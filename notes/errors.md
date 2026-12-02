@@ -208,30 +208,7 @@ cd : 找不到路径 C:\Users\wy\Desktop\Restart\code\code，因为该路径不�
 
 ---
 
-### ⑦ 命令名拼错
-
-**错的命令**
-
-```
-PS C:\Users\wy\Desktop\Restart\code> pyhthn day3.py
-```
-
-**报错（原样）**
-
-```
-pyhthn : 无法将"pyhthn"项识别为 cmdlet、函数、脚本文件或可运行程序的名称。
-    + FullyQualifiedErrorId : CommandNotFoundException
-```
-
-**我当时以为**：代码又写错了。
-
-**真正原因**：`python` 打成了 `pyhthn`。命令名本身就是程序名，拼错一个字母 = 叫了一个不存在的程序。**程序根本没启动**，所以跟代码一点关系都没有。
-
-**一句话教训**：看到 `CommandNotFoundException` 先检查**拼写**，别去翻代码。
-
----
-
-### ⑧ 文件是空的 / 没保存成功
+### ⑦ 文件是空的 / 没保存成功
 
 **现象**
 
