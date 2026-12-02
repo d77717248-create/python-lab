@@ -9,3 +9,8 @@ venv/
 # 编辑器/系统杂物
 .DS_Store
 Thumbs.db
+
+# Obsidian 的个人界面状态（每个机器不一样，不用进仓库；笔记本身要进）
+学习库/.obsidian/workspace.json
+学习库/.obsidian/workspace-mobile.json
+学习库/.obsidian/cache
